@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+logs/
+
+# regenerable backtest data caches (re-fetch via backtest/fetch_universe.py + fetch_spot.py)
+backtest/cache/
